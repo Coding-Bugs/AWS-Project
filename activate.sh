@@ -1,0 +1,1 @@
+conda activate aws_venv
